@@ -1,5 +1,5 @@
 public class TasK {
-     int[] tab;
+    int[] tab;
     int size = 0;
     int K;
 
@@ -53,8 +53,9 @@ public class TasK {
         // Find max between node and it's sons
         int max = i;
         for (int j = 1; j <= K; j++) {
-            if (K*i + j < size && tab[K*i + j] > tab[max])
-                max = K*i + j;
+            int fils_j = K*i + j;
+            if (fils_j < size && tab[fils_j] > tab[max])
+                max = fils_j;
         }
         // Exchange if necessary
         if (max != i) {
